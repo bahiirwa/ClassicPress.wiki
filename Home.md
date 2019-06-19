@@ -1,4 +1,4 @@
-# ClassicPress <img src="src/wp-admin/images/wordpress-logo.svg" height="32" valign="middle">
+# ClassicPress <img src="https://github.com/ClassicPress/ClassicPress/blob/develop/src/wp-admin/images/wordpress-logo.svg" height="32" valign="middle">
 
 **ClassicPress: The business-focused CMS. Powerful. Versatile. Predictable.**
 
