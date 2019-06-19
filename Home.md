@@ -25,6 +25,4 @@ You can see a list of WordPress contributors by going to the [WordPress releases
 
 We are working on several ways to recognize people for their contributions to ClassicPress.  In the meantime, you can view a list of code contributions [here on GitHub](https://github.com/ClassicPress/ClassicPress/compare/LAST_WP_COMMIT...develop).
 
-## Donate to support ClassicPress
 
-Support the ClassicPress project by making a [[donation](https://donate.classicpress.net/)]! 🙏
